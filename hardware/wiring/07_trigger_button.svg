@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1020" width="1800" height="1020" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" role="img" aria-label="7 Trigger button">
+<title>7 Trigger button</title>
+<defs><clipPath id="c1"><path d="M1190.0 224.5 L1207.1 215.5 L1224.2 224.5 L1241.3 215.5 L1258.4 224.5 L1275.5 215.5 L1292.6 224.5 L1309.7 215.5 L1326.8 224.5 L1343.9 215.5 L1361.0 224.5 L1378.1 215.5 L1395.2 224.5 L1412.3 215.5 L1429.4 224.5 L1446.5 215.5 L1463.6 224.5 L1480.7 215.5 L1497.8 224.5 L1514.9 215.5 L1532.0 224.5 L1549.1 215.5 L1566.2 224.5 L1583.3 215.5 L1600.4 224.5 L1617.5 215.5 L1634.6 224.5 L1651.7 215.5 L1668.8 224.5 L1685.9 215.5 L1703.0 224.5 L1720.1 215.5 L1737.2 224.5 L1737.2 534.1 L1190.0 534.1 Z"/></clipPath></defs>
+<rect width="1800" height="1020" fill="#F4F6F8"/>
+<text x="50.0" y="66.0" font-size="42" font-weight="700" fill="#1B1D21" text-anchor="start">7 Trigger button</text>
+<text x="50.0" y="108.0" font-size="28" fill="#59616B" text-anchor="start">Two wires. The button joins pin 14 to ground only while you press it.</text>
+<g transform="translate(0 -20)">
+<rect x="110.0" y="293.0" width="15.0" height="174.0" rx="3" fill="#DADDE1" stroke="#6C737B" stroke-width="2"/>
+<rect x="125.0" y="277.2" width="30.0" height="205.5" rx="3" fill="#C9CDD2" stroke="#6C737B" stroke-width="2"/>
+<rect x="155.0" y="291.5" width="201.0" height="177.0" rx="0" fill="#B9BEC5" stroke="#6C737B" stroke-width="2"/>
+<path d="M164.0 291.5 V468.5" fill="none" stroke="#8B9198" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M179.0 291.5 V468.5" fill="none" stroke="#8B9198" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M194.0 291.5 V468.5" fill="none" stroke="#8B9198" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M209.0 291.5 V468.5" fill="none" stroke="#8B9198" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M224.0 291.5 V468.5" fill="none" stroke="#8B9198" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M239.0 291.5 V468.5" fill="none" stroke="#8B9198" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M254.0 291.5 V468.5" fill="none" stroke="#8B9198" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M269.0 291.5 V468.5" fill="none" stroke="#8B9198" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M284.0 291.5 V468.5" fill="none" stroke="#8B9198" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M299.0 291.5 V468.5" fill="none" stroke="#8B9198" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M314.0 291.5 V468.5" fill="none" stroke="#8B9198" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M329.0 291.5 V468.5" fill="none" stroke="#8B9198" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="218.0" y="276.5" width="39.0" height="207.0" rx="2" fill="#A9AFB7" stroke="#5E656D" stroke-width="2"/>
+<rect x="356.0" y="306.5" width="51.0" height="147.0" rx="3" fill="#F4F4F0" stroke="#4B5159" stroke-width="2"/>
+<path d="M1190.0 224.5 L1207.1 215.5 L1224.2 224.5 L1241.3 215.5 L1258.4 224.5 L1275.5 215.5 L1292.6 224.5 L1309.7 215.5 L1326.8 224.5 L1343.9 215.5 L1361.0 224.5 L1378.1 215.5 L1395.2 224.5 L1412.3 215.5 L1429.4 224.5 L1446.5 215.5 L1463.6 224.5 L1480.7 215.5 L1497.8 224.5 L1514.9 215.5 L1532.0 224.5 L1549.1 215.5 L1566.2 224.5 L1583.3 215.5 L1600.4 224.5 L1617.5 215.5 L1634.6 224.5 L1651.7 215.5 L1668.8 224.5 L1685.9 215.5 L1703.0 224.5 L1720.1 215.5 L1737.2 224.5 L1737.2 534.1 L1190.0 534.1 Z" fill="#24272C" stroke="#0F1113" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g clip-path="url(#c1)">
+<rect x="1295.6" y="-469.8" width="336.0" height="338.6" rx="4" fill="#C6CACF" stroke="#8B9198" stroke-width="2"/>
+<rect x="1306.6" y="-131.3" width="6.0" height="25.6" rx="0" fill="#D9B45A" stroke="none" stroke-width="0"/>
+<rect x="1334.6" y="-131.3" width="6.0" height="25.6" rx="0" fill="#D9B45A" stroke="none" stroke-width="0"/>
+<rect x="1362.6" y="-131.3" width="6.0" height="25.6" rx="0" fill="#D9B45A" stroke="none" stroke-width="0"/>
+<rect x="1390.6" y="-131.3" width="6.0" height="25.6" rx="0" fill="#D9B45A" stroke="none" stroke-width="0"/>
+<rect x="1418.6" y="-131.3" width="6.0" height="25.6" rx="0" fill="#D9B45A" stroke="none" stroke-width="0"/>
+<rect x="1446.6" y="-131.3" width="6.0" height="25.6" rx="0" fill="#D9B45A" stroke="none" stroke-width="0"/>
+<rect x="1474.6" y="-131.3" width="6.0" height="25.6" rx="0" fill="#D9B45A" stroke="none" stroke-width="0"/>
+<rect x="1502.6" y="-131.3" width="6.0" height="25.6" rx="0" fill="#D9B45A" stroke="none" stroke-width="0"/>
+<rect x="1530.6" y="-131.3" width="6.0" height="25.6" rx="0" fill="#D9B45A" stroke="none" stroke-width="0"/>
+<rect x="1558.6" y="-131.3" width="6.0" height="25.6" rx="0" fill="#D9B45A" stroke="none" stroke-width="0"/>
+<rect x="1586.6" y="-131.3" width="6.0" height="25.6" rx="0" fill="#D9B45A" stroke="none" stroke-width="0"/>
+<rect x="1614.6" y="-131.3" width="6.0" height="25.6" rx="0" fill="#D9B45A" stroke="none" stroke-width="0"/>
+<rect x="1296.3" y="20.3" width="334.6" height="86.6" rx="3" fill="#ECEAE2" stroke="#A7A59B" stroke-width="2"/>
+<rect x="1314.9" y="106.9" width="3.0" height="17.7" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="1327.7" y="106.9" width="3.0" height="17.7" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="1340.5" y="106.9" width="3.0" height="17.7" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="1353.3" y="106.9" width="3.0" height="17.7" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="1366.1" y="106.9" width="3.0" height="17.7" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="1378.9" y="106.9" width="3.0" height="17.7" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="1391.7" y="106.9" width="3.0" height="17.7" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="1404.5" y="106.9" width="3.0" height="17.7" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="1417.3" y="106.9" width="3.0" height="17.7" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="1430.1" y="106.9" width="3.0" height="17.7" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="1442.9" y="106.9" width="3.0" height="17.7" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="1455.7" y="106.9" width="3.0" height="17.7" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="1468.5" y="106.9" width="3.0" height="17.7" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="1481.3" y="106.9" width="3.0" height="17.7" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="1494.1" y="106.9" width="3.0" height="17.7" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="1506.9" y="106.9" width="3.0" height="17.7" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="1519.7" y="106.9" width="3.0" height="17.7" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="1532.5" y="106.9" width="3.0" height="17.7" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="1545.3" y="106.9" width="3.0" height="17.7" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="1558.2" y="106.9" width="3.0" height="17.7" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="1571.0" y="106.9" width="3.0" height="17.7" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="1583.8" y="106.9" width="3.0" height="17.7" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="1596.6" y="106.9" width="3.0" height="17.7" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="1609.4" y="106.9" width="3.0" height="17.7" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="1300.3" y="-15.1" width="326.6" height="45.3" rx="3" fill="#3A3E44" stroke="#15171A" stroke-width="2"/>
+<rect x="1274.6" y="232.9" width="59.1" height="70.9" rx="3" fill="#BFC4C9" stroke="#7E858C" stroke-width="1.5"/>
+<circle cx="1304.1" cy="268.3" r="19.7" fill="#2B2E33" stroke="none" stroke-width="0"/>
+<rect x="1593.6" y="232.9" width="59.1" height="70.9" rx="3" fill="#BFC4C9" stroke="#7E858C" stroke-width="1.5"/>
+<circle cx="1623.1" cy="268.3" r="19.7" fill="#2B2E33" stroke="none" stroke-width="0"/>
+<rect x="1385.9" y="252.6" width="21.7" height="33.5" rx="0" fill="#E4E1D2" stroke="#9A978A" stroke-width="1"/>
+<rect x="1419.3" y="252.6" width="21.7" height="33.5" rx="0" fill="#E4E1D2" stroke="#9A978A" stroke-width="1"/>
+<rect x="1452.8" y="252.6" width="21.7" height="33.5" rx="0" fill="#E4E1D2" stroke="#9A978A" stroke-width="1"/>
+<rect x="1486.3" y="252.6" width="21.7" height="33.5" rx="0" fill="#E4E1D2" stroke="#9A978A" stroke-width="1"/>
+<rect x="1519.7" y="252.6" width="21.7" height="33.5" rx="0" fill="#FFFFFF" stroke="#9A978A" stroke-width="1"/>
+</g>
+<rect x="1277.6" y="378.6" width="164.0" height="177.2" rx="6" fill="#AEB4BB" stroke="#5E656D" stroke-width="2"/>
+<rect x="1300.6" y="516.4" width="118.1" height="25.6" rx="5" fill="#3A3E44" stroke="none" stroke-width="0"/>
+<rect x="1451.6" y="378.6" width="164.0" height="177.2" rx="6" fill="#AEB4BB" stroke="#5E656D" stroke-width="2"/>
+<rect x="1474.6" y="516.4" width="118.1" height="25.6" rx="5" fill="#3A3E44" stroke="none" stroke-width="0"/>
+<circle cx="1213.6" cy="262.0" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="1213.6" cy="312.0" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="1213.6" cy="362.0" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="1213.6" cy="412.0" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="1213.6" cy="462.0" r="9.0" fill="#E3B84B" stroke="#0F1113" stroke-width="2"/>
+<circle cx="1213.6" cy="512.0" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="1713.6" cy="262.0" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="1713.6" cy="312.0" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="1713.6" cy="362.0" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="1713.6" cy="412.0" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="1713.6" cy="462.0" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="1713.6" cy="512.0" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<rect x="760.0" y="597.0" width="152.0" height="46.0" rx="23" fill="#FFFFFF" stroke="#1D1E21" stroke-width="4"/>
+<rect x="60.0" y="740.0" width="740.0" height="131.0" rx="10" fill="#FDECEC" stroke="#B8141B" stroke-width="3"/>
+<g><title>main board 14 to trigger button one wire</title><path d="M1213.6 462.0 L810.0 462.0 Q800.0 462.0 800.0 452.0 L800.0 345.0 Q800.0 335.0 790.0 335.0 L407.0 335.0" fill="none" stroke="#7DBB18" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g><title>GND joint trigger to trigger button other wire</title><path d="M760.0 620.0 L610.0 620.0 Q600.0 620.0 600.0 610.0 L600.0 435.0 Q600.0 425.0 590.0 425.0 L407.0 425.0" fill="none" stroke="#1D1E21" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<circle cx="1213.6" cy="462.0" r="5.0" fill="#7DBB18" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="407.0" cy="335.0" r="5.0" fill="#7DBB18" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="760.0" cy="620.0" r="5.0" fill="#1D1E21" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="407.0" cy="425.0" r="5.0" fill="#1D1E21" stroke="#FFFFFF" stroke-width="2"/>
+<text x="110.0" y="246.0" font-size="28" font-weight="700" fill="#1B1D21" text-anchor="start">Trigger button, white end</text>
+<text x="110.0" y="530.0" font-size="26" fill="#1B1D21" text-anchor="start">springs back by itself</text>
+<text x="1228.6" y="271.5" font-size="34" fill="#9299A2" text-anchor="start">10</text>
+<text x="1228.6" y="321.5" font-size="34" fill="#9299A2" text-anchor="start">11</text>
+<text x="1228.6" y="371.5" font-size="34" fill="#9299A2" text-anchor="start">12</text>
+<text x="1228.6" y="421.5" font-size="34" fill="#9299A2" text-anchor="start">13</text>
+<text x="1228.6" y="471.5" font-size="34" font-weight="700" fill="#FFFFFF" text-anchor="start">14</text>
+<text x="1228.6" y="521.5" font-size="34" fill="#9299A2" text-anchor="start">5V</text>
+<text x="1698.6" y="271.5" font-size="34" fill="#9299A2" text-anchor="end">48</text>
+<text x="1698.6" y="321.5" font-size="34" fill="#9299A2" text-anchor="end">47</text>
+<text x="1698.6" y="371.5" font-size="34" fill="#9299A2" text-anchor="end">21</text>
+<text x="1698.6" y="421.5" font-size="34" fill="#9299A2" text-anchor="end">20</text>
+<text x="1698.6" y="471.5" font-size="34" fill="#9299A2" text-anchor="end">19</text>
+<text x="1698.6" y="521.5" font-size="34" fill="#9299A2" text-anchor="end">GND</text>
+<text x="1190.0" y="200.0" font-size="28" font-weight="700" fill="#1B1D21" text-anchor="start">Main board, USB end</text>
+<text x="836.0" y="629.5" font-size="26" font-weight="700" fill="#1B1D21" text-anchor="middle">GND joint</text>
+<text x="440.0" y="320.0" font-size="26" fill="#1B1D21" text-anchor="start">one wire</text>
+<text x="440.0" y="410.0" font-size="26" fill="#1B1D21" text-anchor="start">other wire</text>
+<text x="82.0" y="776.9" font-size="26" font-weight="700" fill="#B8141B" text-anchor="start">Pin 14, not the pin below it</text>
+<text x="82.0" y="811.9" font-size="26" fill="#1B1D21" text-anchor="start">The last pin is 5V. A button on 5V would short</text>
+<text x="82.0" y="846.9" font-size="26" fill="#1B1D21" text-anchor="start">the 5 volts at every press.</text>
+<text x="870.0" y="770.0" font-size="26" font-weight="700" fill="#1B1D21" text-anchor="start">Before you go on</text>
+<text x="870.0" y="808.0" font-size="26" fill="#1B1D21" text-anchor="start">Meter on the beep mark, button not plugged in yet: silent while</text>
+<text x="870.0" y="846.0" font-size="26" fill="#1B1D21" text-anchor="start">you do not press, a beep while you press. Either of the two wires</text>
+<text x="870.0" y="884.0" font-size="26" fill="#1B1D21" text-anchor="start">can go to either place.</text>
+<text x="870.0" y="922.0" font-size="26" fill="#1B1D21" text-anchor="start">On the camera a click changes the mode. If a press does nothing,</text>
+<text x="870.0" y="960.0" font-size="26" fill="#1B1D21" text-anchor="start">a plug is loose or pin 14 is joined to ground all the time.</text>
+</g>
+</svg>

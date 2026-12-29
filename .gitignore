@@ -1,0 +1,13 @@
+# build results
+build/
+*.bin
+*.elf
+*.map
+__pycache__/
+
+# pictures saved with tools/thermalcam.py
+view_*.png
+
+# FreeCAD backups
+*.FCStd1
+*.FCBak

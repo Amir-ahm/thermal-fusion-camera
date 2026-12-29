@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1280" width="1800" height="1280" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" role="img" aria-label="9 Battery level">
+<title>9 Battery level</title>
+<defs><clipPath id="c1"><path d="M60.0 643.6 L541.6 643.6 L541.6 951.2 L524.4 960.2 L507.2 951.2 L490.0 960.2 L472.8 951.2 L455.6 960.2 L438.4 951.2 L421.2 960.2 L404.0 951.2 L386.8 960.2 L369.6 951.2 L352.4 960.2 L335.2 951.2 L318.0 960.2 L300.8 951.2 L283.6 960.2 L266.4 951.2 L249.2 960.2 L232.0 951.2 L214.8 960.2 L197.6 951.2 L180.4 960.2 L163.2 951.2 L146.0 960.2 L128.8 951.2 L111.6 960.2 L94.4 951.2 L77.2 960.2 L60.0 951.2 Z"/></clipPath></defs>
+<rect width="1800" height="1280" fill="#F4F6F8"/>
+<text x="50.0" y="66.0" font-size="42" font-weight="700" fill="#1B1D21" text-anchor="start">9 Battery level</text>
+<text x="50.0" y="108.0" font-size="28" fill="#59616B" text-anchor="start">Two equal resistors halve the battery voltage, so that pin 1 can read it. Battery and USB out before you solder.</text>
+<g transform="translate(0 -50)">
+<path d="M1149.8 250.0 H1715.8 L1735.6 269.8 V512.4 L1715.8 532.2 H1149.8 L1130.0 512.4 V269.8 Z" fill="#1D3F8F" stroke="#122A63" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1143.2" y="307.8" width="56.1" height="56.1" rx="2" fill="#C9CDD2" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="1171.2" cy="335.8" r="13.2" fill="#EFE7CF" stroke="#6C6F75" stroke-width="1.5"/>
+<rect x="1143.2" y="418.3" width="56.1" height="56.1" rx="2" fill="#C9CDD2" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="1171.2" cy="446.4" r="13.2" fill="#EFE7CF" stroke="#6C6F75" stroke-width="1.5"/>
+<rect x="1666.3" y="307.8" width="56.1" height="56.1" rx="2" fill="#C9CDD2" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="1694.3" cy="335.8" r="13.2" fill="#EFE7CF" stroke="#6C6F75" stroke-width="1.5"/>
+<rect x="1666.3" y="418.3" width="56.1" height="56.1" rx="2" fill="#C9CDD2" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="1694.3" cy="446.4" r="13.2" fill="#EFE7CF" stroke="#6C6F75" stroke-width="1.5"/>
+<rect x="1252.1" y="375.4" width="118.8" height="118.8" rx="8" fill="#2A2D31" stroke="#0C0D0F" stroke-width="2"/>
+<circle cx="1311.5" cy="434.8" r="44.6" fill="#3B3F45" stroke="#17191C" stroke-width="2"/>
+<rect x="1275.2" y="283.0" width="26.4" height="56.1" rx="0" fill="#B08D62" stroke="#EDEDED" stroke-width="1.5"/>
+<rect x="1387.4" y="283.0" width="26.4" height="56.1" rx="0" fill="#B08D62" stroke="#EDEDED" stroke-width="1.5"/>
+<rect x="1328.0" y="292.9" width="33.0" height="36.3" rx="0" fill="#17191C" stroke="#000" stroke-width="1"/>
+<rect x="1329.7" y="281.4" width="6.6" height="9.9" rx="0" fill="#D5D9DD" stroke="none" stroke-width="0"/>
+<rect x="1329.7" y="332.5" width="6.6" height="9.9" rx="0" fill="#D5D9DD" stroke="none" stroke-width="0"/>
+<rect x="1342.0" y="281.4" width="6.6" height="9.9" rx="0" fill="#D5D9DD" stroke="none" stroke-width="0"/>
+<rect x="1342.0" y="332.5" width="6.6" height="9.9" rx="0" fill="#D5D9DD" stroke="none" stroke-width="0"/>
+<rect x="1354.4" y="281.4" width="6.6" height="9.9" rx="0" fill="#D5D9DD" stroke="none" stroke-width="0"/>
+<rect x="1354.4" y="332.5" width="6.6" height="9.9" rx="0" fill="#D5D9DD" stroke="none" stroke-width="0"/>
+<rect x="1436.9" y="464.5" width="92.4" height="42.9" rx="2" fill="#17191C" stroke="#EDEDED" stroke-width="1.5"/>
+<rect x="1542.5" y="228.6" width="28.1" height="29.7" rx="1" fill="#D9A93A" stroke="#7F5D12" stroke-width="1.5"/>
+<path d="M1556.5 228.6 v11.5" fill="none" stroke="#5C420B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1430.3" y="254.9" width="148.5" height="174.9" rx="3" fill="#2C7BE5" stroke="#164C9C" stroke-width="2"/>
+<rect x="1430.3" y="403.5" width="148.5" height="26.4" rx="0" fill="#1F62BE" stroke="none" stroke-width="0"/>
+<path d="M840.0 529.0 V751.0" fill="none" stroke="#9BA1A9" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="817.0" y="565.0" width="46.0" height="150.0" rx="12" fill="#4F9FD0" stroke="#2A6489" stroke-width="2"/>
+<rect x="817.0" y="586.0" width="46.0" height="9.0" rx="0" fill="#7A4A21" stroke="none" stroke-width="0"/>
+<rect x="817.0" y="610.8" width="46.0" height="9.0" rx="0" fill="#111" stroke="none" stroke-width="0"/>
+<rect x="817.0" y="635.5" width="46.0" height="9.0" rx="0" fill="#111" stroke="none" stroke-width="0"/>
+<rect x="817.0" y="660.2" width="46.0" height="9.0" rx="0" fill="#F08A1A" stroke="none" stroke-width="0"/>
+<rect x="817.0" y="694.0" width="46.0" height="9.0" rx="0" fill="#7A4A21" stroke="none" stroke-width="0"/>
+<path d="M840.0 751.0 V973.0" fill="none" stroke="#9BA1A9" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="817.0" y="787.0" width="46.0" height="150.0" rx="12" fill="#4F9FD0" stroke="#2A6489" stroke-width="2"/>
+<rect x="817.0" y="808.0" width="46.0" height="9.0" rx="0" fill="#7A4A21" stroke="none" stroke-width="0"/>
+<rect x="817.0" y="832.8" width="46.0" height="9.0" rx="0" fill="#111" stroke="none" stroke-width="0"/>
+<rect x="817.0" y="857.5" width="46.0" height="9.0" rx="0" fill="#111" stroke="none" stroke-width="0"/>
+<rect x="817.0" y="882.2" width="46.0" height="9.0" rx="0" fill="#F08A1A" stroke="none" stroke-width="0"/>
+<rect x="817.0" y="916.0" width="46.0" height="9.0" rx="0" fill="#7A4A21" stroke="none" stroke-width="0"/>
+<rect x="442.0" y="423.4" width="198.0" height="46.0" rx="23" fill="#FFFFFF" stroke="#D8232A" stroke-width="4"/>
+<rect x="155.8" y="531.0" width="290.0" height="121.3" rx="3" fill="#33373D" stroke="#17191C" stroke-width="2"/>
+<path d="M196.4 626.3 V557.0 h34.8 V609.0 h34.8 V557.0 h34.8 V609.0 h34.8 V557.0 h34.8 V609.0 h34.8" fill="none" stroke="#8F969E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60.0 643.6 L541.6 643.6 L541.6 951.2 L524.4 960.2 L507.2 951.2 L490.0 960.2 L472.8 951.2 L455.6 960.2 L438.4 951.2 L421.2 960.2 L404.0 951.2 L386.8 960.2 L369.6 951.2 L352.4 960.2 L335.2 951.2 L318.0 960.2 L300.8 951.2 L283.6 960.2 L266.4 951.2 L249.2 960.2 L232.0 951.2 L214.8 960.2 L197.6 951.2 L180.4 960.2 L163.2 951.2 L146.0 960.2 L128.8 951.2 L111.6 960.2 L94.4 951.2 L77.2 960.2 L60.0 951.2 Z" fill="#24272C" stroke="#0F1113" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g clip-path="url(#c1)">
+<rect x="155.8" y="634.9" width="290.0" height="298.0" rx="4" fill="#C6CACF" stroke="#8B9198" stroke-width="2"/>
+<rect x="164.9" y="932.9" width="6.0" height="22.5" rx="0" fill="#D9B45A" stroke="none" stroke-width="0"/>
+<rect x="189.0" y="932.9" width="6.0" height="22.5" rx="0" fill="#D9B45A" stroke="none" stroke-width="0"/>
+<rect x="213.2" y="932.9" width="6.0" height="22.5" rx="0" fill="#D9B45A" stroke="none" stroke-width="0"/>
+<rect x="237.4" y="932.9" width="6.0" height="22.5" rx="0" fill="#D9B45A" stroke="none" stroke-width="0"/>
+<rect x="261.5" y="932.9" width="6.0" height="22.5" rx="0" fill="#D9B45A" stroke="none" stroke-width="0"/>
+<rect x="285.7" y="932.9" width="6.0" height="22.5" rx="0" fill="#D9B45A" stroke="none" stroke-width="0"/>
+<rect x="309.9" y="932.9" width="6.0" height="22.5" rx="0" fill="#D9B45A" stroke="none" stroke-width="0"/>
+<rect x="334.0" y="932.9" width="6.0" height="22.5" rx="0" fill="#D9B45A" stroke="none" stroke-width="0"/>
+<rect x="358.2" y="932.9" width="6.0" height="22.5" rx="0" fill="#D9B45A" stroke="none" stroke-width="0"/>
+<rect x="382.4" y="932.9" width="6.0" height="22.5" rx="0" fill="#D9B45A" stroke="none" stroke-width="0"/>
+<rect x="406.5" y="932.9" width="6.0" height="22.5" rx="0" fill="#D9B45A" stroke="none" stroke-width="0"/>
+<rect x="430.7" y="932.9" width="6.0" height="22.5" rx="0" fill="#D9B45A" stroke="none" stroke-width="0"/>
+<rect x="153.5" y="1066.3" width="294.5" height="76.2" rx="3" fill="#ECEAE2" stroke="#A7A59B" stroke-width="2"/>
+<rect x="169.7" y="1142.5" width="3.0" height="15.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="181.0" y="1142.5" width="3.0" height="15.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="192.2" y="1142.5" width="3.0" height="15.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="203.5" y="1142.5" width="3.0" height="15.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="214.8" y="1142.5" width="3.0" height="15.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="226.0" y="1142.5" width="3.0" height="15.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="237.3" y="1142.5" width="3.0" height="15.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="248.6" y="1142.5" width="3.0" height="15.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="259.9" y="1142.5" width="3.0" height="15.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="271.1" y="1142.5" width="3.0" height="15.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="282.4" y="1142.5" width="3.0" height="15.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="293.7" y="1142.5" width="3.0" height="15.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="304.9" y="1142.5" width="3.0" height="15.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="316.2" y="1142.5" width="3.0" height="15.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="327.5" y="1142.5" width="3.0" height="15.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="338.7" y="1142.5" width="3.0" height="15.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="350.0" y="1142.5" width="3.0" height="15.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="361.3" y="1142.5" width="3.0" height="15.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="372.5" y="1142.5" width="3.0" height="15.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="383.8" y="1142.5" width="3.0" height="15.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="395.1" y="1142.5" width="3.0" height="15.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="406.3" y="1142.5" width="3.0" height="15.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="417.6" y="1142.5" width="3.0" height="15.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="428.9" y="1142.5" width="3.0" height="15.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="157.5" y="1035.1" width="286.5" height="39.8" rx="3" fill="#3A3E44" stroke="#15171A" stroke-width="2"/>
+<rect x="137.8" y="1253.4" width="52.0" height="62.4" rx="3" fill="#BFC4C9" stroke="#7E858C" stroke-width="1.5"/>
+<circle cx="163.8" cy="1284.5" r="17.3" fill="#2B2E33" stroke="none" stroke-width="0"/>
+<rect x="411.8" y="1253.4" width="52.0" height="62.4" rx="3" fill="#BFC4C9" stroke="#7E858C" stroke-width="1.5"/>
+<circle cx="437.8" cy="1284.5" r="17.3" fill="#2B2E33" stroke="none" stroke-width="0"/>
+<rect x="232.4" y="1270.7" width="19.1" height="29.4" rx="0" fill="#E4E1D2" stroke="#9A978A" stroke-width="1"/>
+<rect x="261.8" y="1270.7" width="19.1" height="29.4" rx="0" fill="#E4E1D2" stroke="#9A978A" stroke-width="1"/>
+<rect x="291.3" y="1270.7" width="19.1" height="29.4" rx="0" fill="#E4E1D2" stroke="#9A978A" stroke-width="1"/>
+<rect x="320.7" y="1270.7" width="19.1" height="29.4" rx="0" fill="#E4E1D2" stroke="#9A978A" stroke-width="1"/>
+<rect x="350.2" y="1270.7" width="19.1" height="29.4" rx="0" fill="#FFFFFF" stroke="#9A978A" stroke-width="1"/>
+</g>
+<circle cx="80.8" cy="663.0" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="80.8" cy="707.0" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="80.8" cy="751.0" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="80.8" cy="795.0" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="80.8" cy="839.0" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="80.8" cy="883.0" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="80.8" cy="927.0" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="520.8" cy="663.0" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="520.8" cy="707.0" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="520.8" cy="751.0" r="9.0" fill="#E3B84B" stroke="#0F1113" stroke-width="2"/>
+<circle cx="520.8" cy="795.0" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="520.8" cy="839.0" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="520.8" cy="883.0" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="520.8" cy="927.0" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<rect x="764.0" y="1010.0" width="152.0" height="46.0" rx="23" fill="#FFFFFF" stroke="#1D1E21" stroke-width="4"/>
+<rect x="1130.0" y="600.0" width="620.0" height="131.0" rx="10" fill="#FDECEC" stroke="#B8141B" stroke-width="3"/>
+<rect x="1130.0" y="757.0" width="620.0" height="166.0" rx="10" fill="#FDECEC" stroke="#B8141B" stroke-width="3"/>
+<g><title>on/off button other wire to booster VIN+</title><path d="M640.0 446.4 L1171.2 446.4" fill="none" stroke="#D8232A" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g><title>booster VIN+ to 100 kilohm A outer end</title><path d="M1171.2 446.4 L850.0 446.4 Q840.0 446.4 840.0 456.4 L840.0 529.0" fill="none" stroke="#D8232A" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g><title>100 kilohm A middle to main board 1</title><path d="M840.0 751.0 L520.8 751.0" fill="none" stroke="#7C8794" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g><title>GND joint divider to 100 kilohm B outer end</title><path d="M840.0 1010.0 L840.0 973.0" fill="none" stroke="#1D1E21" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<circle cx="840.0" cy="446.4" r="13.0" fill="#D8232A" stroke="#F4F6F8" stroke-width="3"/>
+<circle cx="840.0" cy="751.0" r="12.0" fill="#7C8794" stroke="#F4F6F8" stroke-width="3"/>
+<circle cx="640.0" cy="446.4" r="7.0" fill="#D8232A" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="1171.2" cy="446.4" r="7.0" fill="#D8232A" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="1171.2" cy="446.4" r="5.0" fill="#D8232A" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="840.0" cy="529.0" r="5.0" fill="#D8232A" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="840.0" cy="751.0" r="5.0" fill="#7C8794" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="520.8" cy="751.0" r="5.0" fill="#7C8794" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="840.0" cy="1010.0" r="5.0" fill="#1D1E21" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="840.0" cy="973.0" r="5.0" fill="#1D1E21" stroke="#FFFFFF" stroke-width="2"/>
+<text x="1138.2" y="299.5" font-size="28" font-weight="700" fill="#FFFFFF" text-anchor="start">VIN−</text>
+<text x="1138.2" y="503.1" font-size="28" font-weight="700" fill="#FFFFFF" text-anchor="start">VIN+</text>
+<text x="1727.3" y="299.5" font-size="28" font-weight="700" fill="#FFFFFF" text-anchor="end">VOUT−</text>
+<text x="1727.3" y="503.1" font-size="28" font-weight="700" fill="#FFFFFF" text-anchor="end">VOUT+</text>
+<text x="1311.5" y="444.3" font-size="26" fill="#AEB4BB" text-anchor="middle">220</text>
+<text x="1130.0" y="214.0" font-size="28" font-weight="700" fill="#1B1D21" text-anchor="start">Booster MT3608</text>
+<text x="541.0" y="455.9" font-size="26" font-weight="700" fill="#1B1D21" text-anchor="middle">On/off button</text>
+<text x="95.8" y="672.5" font-size="30" fill="#9299A2" text-anchor="start">3V3</text>
+<text x="95.8" y="716.5" font-size="30" fill="#9299A2" text-anchor="start">EN</text>
+<text x="95.8" y="760.5" font-size="30" fill="#9299A2" text-anchor="start">4</text>
+<text x="95.8" y="804.5" font-size="30" fill="#9299A2" text-anchor="start">5</text>
+<text x="95.8" y="848.5" font-size="30" fill="#9299A2" text-anchor="start">6</text>
+<text x="95.8" y="892.5" font-size="30" fill="#9299A2" text-anchor="start">7</text>
+<text x="95.8" y="936.5" font-size="30" fill="#9299A2" text-anchor="start">15</text>
+<text x="505.8" y="672.5" font-size="30" fill="#9299A2" text-anchor="end">TX</text>
+<text x="505.8" y="716.5" font-size="30" fill="#9299A2" text-anchor="end">RX</text>
+<text x="505.8" y="760.5" font-size="30" font-weight="700" fill="#FFFFFF" text-anchor="end">1</text>
+<text x="505.8" y="804.5" font-size="30" fill="#9299A2" text-anchor="end">2</text>
+<text x="505.8" y="848.5" font-size="30" fill="#9299A2" text-anchor="end">42</text>
+<text x="505.8" y="892.5" font-size="30" fill="#9299A2" text-anchor="end">41</text>
+<text x="505.8" y="936.5" font-size="30" fill="#9299A2" text-anchor="end">40</text>
+<text x="60.0" y="510.0" font-size="28" font-weight="700" fill="#1B1D21" text-anchor="start">Main board, antenna end</text>
+<text x="840.0" y="1042.5" font-size="26" font-weight="700" fill="#1B1D21" text-anchor="middle">GND joint</text>
+<text x="884.0" y="650.0" font-size="30" font-weight="700" fill="#1B1D21" text-anchor="start">100 kΩ</text>
+<text x="884.0" y="872.0" font-size="30" font-weight="700" fill="#1B1D21" text-anchor="start">100 kΩ</text>
+<text x="884.0" y="742.0" font-size="26" fill="#1B1D21" text-anchor="start">middle:</text>
+<text x="884.0" y="774.0" font-size="26" fill="#1B1D21" text-anchor="start">half the voltage</text>
+<text x="1152.0" y="636.9" font-size="26" font-weight="700" fill="#B8141B" text-anchor="start">Only the middle goes to pin 1</text>
+<text x="1152.0" y="671.9" font-size="26" fill="#1B1D21" text-anchor="start">The battery gives up to 4.2 V, too much for</text>
+<text x="1152.0" y="706.9" font-size="26" fill="#1B1D21" text-anchor="start">the pin. Never join VIN+ straight to it.</text>
+<text x="1152.0" y="793.9" font-size="26" font-weight="700" fill="#B8141B" text-anchor="start">Cover all three joints</text>
+<text x="1152.0" y="828.9" font-size="26" fill="#1B1D21" text-anchor="start">A bare leg that touches the output of the</text>
+<text x="1152.0" y="863.9" font-size="26" fill="#1B1D21" text-anchor="start">booster puts 5 V on pin 1. Keep the resistors</text>
+<text x="1152.0" y="898.9" font-size="26" fill="#1B1D21" text-anchor="start">away from the booster.</text>
+<text x="60.0" y="1150.0" font-size="28" font-weight="700" fill="#1B1D21" text-anchor="start">Before you go on</text>
+<text x="60.0" y="1190.0" font-size="26" fill="#1B1D21" text-anchor="start">With the battery in and the button on, the lower right corner of the screen shows the charge in percent. “BAT?” means that pin 1</text>
+<text x="60.0" y="1226.0" font-size="26" fill="#1B1D21" text-anchor="start">reads nothing. On USB alone (battery out, button off) the command batcheck tells more: up_mv is about 2300 when all is right, about</text>
+<text x="60.0" y="1262.0" font-size="26" fill="#1B1D21" text-anchor="start">3170 when nothing is connected, near 0 when pin 1 touches ground.</text>
+</g>
+</svg>

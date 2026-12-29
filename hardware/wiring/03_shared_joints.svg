@@ -1,0 +1,281 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1320" width="1800" height="1320" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" role="img" aria-label="3 Shared joints: one pin feeds several parts">
+<title>3 Shared joints: one pin feeds several parts</title>
+<defs><clipPath id="c1"><path d="M120.0 330.0 L448.3 330.0 L448.3 926.5 L120.0 926.5 Z"/></clipPath></defs>
+<rect width="1800" height="1320" fill="#F4F6F8"/>
+<text x="50.0" y="66.0" font-size="42" font-weight="700" fill="#1B1D21" text-anchor="start">3 Shared joints: one pin feeds several parts</text>
+<text x="50.0" y="108.0" font-size="28" fill="#59616B" text-anchor="start">The main board has one 3V3, one 5V and one GND pin to use. All wires of one joint are soldered together.</text>
+<g transform="translate(0 -50)">
+<rect x="200.2" y="253.2" width="168.0" height="82.7" rx="3" fill="#33373D" stroke="#17191C" stroke-width="2"/>
+<path d="M223.7 318.2 V270.9 h20.2 V306.4 h20.2 V270.9 h20.2 V306.4 h20.2 V270.9 h20.2 V306.4 h20.2" fill="none" stroke="#8F969E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M120.0 330.0 L448.3 330.0 L448.3 926.5 L120.0 926.5 Z" fill="#24272C" stroke="#0F1113" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g clip-path="url(#c1)">
+<rect x="200.2" y="324.1" width="168.0" height="203.1" rx="4" fill="#C6CACF" stroke="#8B9198" stroke-width="2"/>
+<rect x="204.2" y="527.2" width="6.0" height="15.4" rx="0" fill="#D9B45A" stroke="none" stroke-width="0"/>
+<rect x="218.2" y="527.2" width="6.0" height="15.4" rx="0" fill="#D9B45A" stroke="none" stroke-width="0"/>
+<rect x="232.2" y="527.2" width="6.0" height="15.4" rx="0" fill="#D9B45A" stroke="none" stroke-width="0"/>
+<rect x="246.2" y="527.2" width="6.0" height="15.4" rx="0" fill="#D9B45A" stroke="none" stroke-width="0"/>
+<rect x="260.2" y="527.2" width="6.0" height="15.4" rx="0" fill="#D9B45A" stroke="none" stroke-width="0"/>
+<rect x="274.2" y="527.2" width="6.0" height="15.4" rx="0" fill="#D9B45A" stroke="none" stroke-width="0"/>
+<rect x="288.2" y="527.2" width="6.0" height="15.4" rx="0" fill="#D9B45A" stroke="none" stroke-width="0"/>
+<rect x="302.2" y="527.2" width="6.0" height="15.4" rx="0" fill="#D9B45A" stroke="none" stroke-width="0"/>
+<rect x="316.2" y="527.2" width="6.0" height="15.4" rx="0" fill="#D9B45A" stroke="none" stroke-width="0"/>
+<rect x="330.2" y="527.2" width="6.0" height="15.4" rx="0" fill="#D9B45A" stroke="none" stroke-width="0"/>
+<rect x="344.2" y="527.2" width="6.0" height="15.4" rx="0" fill="#D9B45A" stroke="none" stroke-width="0"/>
+<rect x="358.2" y="527.2" width="6.0" height="15.4" rx="0" fill="#D9B45A" stroke="none" stroke-width="0"/>
+<rect x="185.2" y="618.2" width="198.0" height="52.0" rx="3" fill="#ECEAE2" stroke="#A7A59B" stroke-width="2"/>
+<rect x="195.6" y="670.2" width="3.0" height="10.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="203.1" y="670.2" width="3.0" height="10.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="210.7" y="670.2" width="3.0" height="10.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="218.3" y="670.2" width="3.0" height="10.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="225.9" y="670.2" width="3.0" height="10.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="233.4" y="670.2" width="3.0" height="10.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="241.0" y="670.2" width="3.0" height="10.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="248.6" y="670.2" width="3.0" height="10.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="256.2" y="670.2" width="3.0" height="10.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="263.7" y="670.2" width="3.0" height="10.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="271.3" y="670.2" width="3.0" height="10.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="278.9" y="670.2" width="3.0" height="10.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="286.5" y="670.2" width="3.0" height="10.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="294.0" y="670.2" width="3.0" height="10.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="301.6" y="670.2" width="3.0" height="10.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="309.2" y="670.2" width="3.0" height="10.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="316.8" y="670.2" width="3.0" height="10.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="324.3" y="670.2" width="3.0" height="10.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="331.9" y="670.2" width="3.0" height="10.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="339.5" y="670.2" width="3.0" height="10.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="347.1" y="670.2" width="3.0" height="10.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="354.6" y="670.2" width="3.0" height="10.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="362.2" y="670.2" width="3.0" height="10.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="369.8" y="670.2" width="3.0" height="10.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="189.2" y="596.9" width="190.0" height="27.2" rx="3" fill="#3A3E44" stroke="#15171A" stroke-width="2"/>
+<rect x="216.7" y="691.4" width="135.0" height="33.0" rx="2" fill="#F2F3F4" stroke="none" stroke-width="0"/>
+<rect x="185.2" y="745.7" width="35.4" height="42.5" rx="3" fill="#BFC4C9" stroke="#7E858C" stroke-width="1.5"/>
+<circle cx="202.9" cy="767.0" r="11.8" fill="#2B2E33" stroke="none" stroke-width="0"/>
+<rect x="347.7" y="745.7" width="35.4" height="42.5" rx="3" fill="#BFC4C9" stroke="#7E858C" stroke-width="1.5"/>
+<circle cx="365.5" cy="767.0" r="11.8" fill="#2B2E33" stroke="none" stroke-width="0"/>
+<rect x="237.5" y="757.6" width="13.0" height="20.1" rx="0" fill="#E4E1D2" stroke="#9A978A" stroke-width="1"/>
+<rect x="257.6" y="757.6" width="13.0" height="20.1" rx="0" fill="#E4E1D2" stroke="#9A978A" stroke-width="1"/>
+<rect x="277.7" y="757.6" width="13.0" height="20.1" rx="0" fill="#E4E1D2" stroke="#9A978A" stroke-width="1"/>
+<rect x="297.8" y="757.6" width="13.0" height="20.1" rx="0" fill="#E4E1D2" stroke="#9A978A" stroke-width="1"/>
+<rect x="317.8" y="757.6" width="13.0" height="20.1" rx="0" fill="#FFFFFF" stroke="#9A978A" stroke-width="1"/>
+</g>
+<rect x="187.2" y="833.1" width="78.5" height="106.3" rx="6" fill="#AEB4BB" stroke="#5E656D" stroke-width="2"/>
+<rect x="198.2" y="915.8" width="56.5" height="15.4" rx="5" fill="#3A3E44" stroke="none" stroke-width="0"/>
+<rect x="275.7" y="833.1" width="78.5" height="106.3" rx="6" fill="#AEB4BB" stroke="#5E656D" stroke-width="2"/>
+<rect x="286.7" y="915.8" width="56.5" height="15.4" rx="5" fill="#3A3E44" stroke="none" stroke-width="0"/>
+<circle cx="134.2" cy="343.2" r="9.0" fill="#E3B84B" stroke="#0F1113" stroke-width="2"/>
+<circle cx="134.2" cy="373.2" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="134.2" cy="403.2" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="134.2" cy="433.2" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="134.2" cy="463.2" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="134.2" cy="493.2" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="134.2" cy="523.2" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="134.2" cy="553.2" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="134.2" cy="583.2" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="134.2" cy="613.2" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="134.2" cy="643.2" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="134.2" cy="673.2" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="134.2" cy="703.2" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="134.2" cy="733.2" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="134.2" cy="763.2" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="134.2" cy="793.2" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="134.2" cy="823.2" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="134.2" cy="853.2" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="134.2" cy="883.2" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="134.2" cy="913.2" r="9.0" fill="#E3B84B" stroke="#0F1113" stroke-width="2"/>
+<circle cx="434.2" cy="343.2" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="434.2" cy="373.2" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="434.2" cy="403.2" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="434.2" cy="433.2" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="434.2" cy="463.2" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="434.2" cy="493.2" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="434.2" cy="523.2" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="434.2" cy="553.2" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="434.2" cy="583.2" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="434.2" cy="613.2" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="434.2" cy="643.2" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="434.2" cy="673.2" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="434.2" cy="703.2" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="434.2" cy="733.2" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="434.2" cy="763.2" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="434.2" cy="793.2" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="434.2" cy="823.2" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="434.2" cy="853.2" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="434.2" cy="883.2" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="434.2" cy="913.2" r="9.0" fill="#E3B84B" stroke="#0F1113" stroke-width="2"/>
+<rect x="640.0" y="262.0" width="46.0" height="150.0" rx="12" fill="#F28C00" stroke="#FFFFFF" stroke-width="3"/>
+<rect x="640.0" y="530.0" width="46.0" height="430.0" rx="12" fill="#1D1E21" stroke="#FFFFFF" stroke-width="3"/>
+<rect x="640.0" y="1090.0" width="46.0" height="220.0" rx="12" fill="#D8232A" stroke="#FFFFFF" stroke-width="3"/>
+<rect x="748.0" y="279.0" width="176.0" height="46.0" rx="23" fill="#FFFFFF" stroke="#F28C00" stroke-width="4"/>
+<rect x="748.0" y="349.0" width="241.0" height="46.0" rx="23" fill="#FFFFFF" stroke="#F28C00" stroke-width="4"/>
+<rect x="748.0" y="547.0" width="224.0" height="46.0" rx="23" fill="#FFFFFF" stroke="#1D1E21" stroke-width="4"/>
+<rect x="748.0" y="617.0" width="182.0" height="46.0" rx="23" fill="#FFFFFF" stroke="#1D1E21" stroke-width="4"/>
+<rect x="748.0" y="687.0" width="244.0" height="46.0" rx="23" fill="#FFFFFF" stroke="#1D1E21" stroke-width="4"/>
+<rect x="748.0" y="757.0" width="210.0" height="46.0" rx="23" fill="#FFFFFF" stroke="#1D1E21" stroke-width="4"/>
+<rect x="748.0" y="827.0" width="182.0" height="46.0" rx="23" fill="#FFFFFF" stroke="#1D1E21" stroke-width="4"/>
+<rect x="748.0" y="897.0" width="282.0" height="46.0" rx="23" fill="#FFFFFF" stroke="#1D1E21" stroke-width="4"/>
+<rect x="748.0" y="1107.0" width="224.0" height="46.0" rx="23" fill="#FFFFFF" stroke="#D8232A" stroke-width="4"/>
+<rect x="748.0" y="1177.0" width="179.0" height="46.0" rx="23" fill="#FFFFFF" stroke="#D8232A" stroke-width="4"/>
+<rect x="748.0" y="1247.0" width="218.0" height="46.0" rx="23" fill="#FFFFFF" stroke="#D8232A" stroke-width="4"/>
+<path d="M1200 270 H1370 L1410 270" fill="none" stroke="#1D1E21" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1414 270 H1500" fill="none" stroke="#D08A4E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1200 300 H1370 L1410 300" fill="none" stroke="#1D1E21" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1414 300 H1500" fill="none" stroke="#D08A4E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1200 330 H1370 L1410 330" fill="none" stroke="#1D1E21" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1414 330 H1500" fill="none" stroke="#D08A4E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1260.0" y="254.0" width="90.0" height="92.0" rx="14" fill="#4A4F57" stroke="#FFFFFF" stroke-width="2"/>
+<rect x="1272.0" y="264.0" width="66.0" height="8.0" rx="3" fill="#79808A" stroke="none" stroke-width="0"/>
+<path d="M1200 440 H1360 L1400 460" fill="none" stroke="#1D1E21" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1200 470 H1360 L1400 470" fill="none" stroke="#1D1E21" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1200 500 H1360 L1400 480" fill="none" stroke="#1D1E21" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1404 470 q12 -16 24 0 q-12 16 0 0 q12 -16 24 0 q-12 16 0 0 q12 -16 24 0 q-12 16 0 0 q12 -16 24 0 q-12 16 0 0" fill="none" stroke="#D08A4E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1404 470 h92" fill="none" stroke="#D08A4E" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1412 476 l8 -12" fill="none" stroke="#8F5A2B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1424 476 l8 -12" fill="none" stroke="#8F5A2B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1436 476 l8 -12" fill="none" stroke="#8F5A2B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1448 476 l8 -12" fill="none" stroke="#8F5A2B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1460 476 l8 -12" fill="none" stroke="#8F5A2B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1472 476 l8 -12" fill="none" stroke="#8F5A2B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1484 476 l8 -12" fill="none" stroke="#8F5A2B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1200 610 H1360 L1400 630" fill="none" stroke="#1D1E21" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1200 640 H1360 L1400 640" fill="none" stroke="#1D1E21" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1200 670 H1360 L1400 650" fill="none" stroke="#1D1E21" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="1446" cy="640" rx="54" ry="19" fill="#C9CDD2" stroke="#7E858C" stroke-width="2"/>
+<ellipse cx="1432" cy="633" rx="26" ry="4" fill="#FFFFFF"/>
+<path d="M1200 780 H1340 L1380 800" fill="none" stroke="#1D1E21" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1200 810 H1340 L1380 810" fill="none" stroke="#1D1E21" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1200 840 H1340 L1380 820" fill="none" stroke="#1D1E21" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1366.0" y="784.0" width="140.0" height="52.0" rx="14" fill="#4A4F57" stroke="#1B1D21" stroke-width="2"/>
+<rect x="1378.0" y="792.0" width="110.0" height="7.0" rx="3" fill="#79808A" stroke="none" stroke-width="0"/>
+<rect x="1142.0" y="910.0" width="610.0" height="131.0" rx="10" fill="#FDECEC" stroke="#B8141B" stroke-width="3"/>
+<path d="M1142 1145 h90" fill="none" stroke="#1D1E21" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1230.0" y="1130.0" width="84.0" height="30.0" rx="3" fill="#2B2E33" stroke="#0F1113" stroke-width="1.5"/>
+<rect x="1300.0" y="1139.0" width="16.0" height="12.0" rx="0" fill="#0B0C0D" stroke="none" stroke-width="0"/>
+<path d="M1142 1201 h90" fill="none" stroke="#1D1E21" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1230.0" y="1186.0" width="62.0" height="30.0" rx="3" fill="#2B2E33" stroke="#0F1113" stroke-width="1.5"/>
+<path d="M1292 1201 h30" fill="none" stroke="#C9A24A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<g><title>main board 3V3 to 3V3 joint in</title><path d="M134.2 343.2 L94.0 343.2 Q84.0 343.2 84.0 333.2 L84.0 226.0 Q84.0 216.0 94.0 216.0 L580.0 216.0 Q590.0 216.0 590.0 226.0 L590.0 292.0 Q590.0 302.0 600.0 302.0 L640.0 302.0" fill="none" stroke="#F28C00" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g><title>GND joint board to main board GND</title><path d="M640.0 913.2 L434.2 913.2" fill="none" stroke="#1D1E21" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g><title>5 V joint board to main board 5V</title><path d="M640.0 1200.0 L570.0 1200.0 Q560.0 1200.0 560.0 1190.0 L560.0 1040.0 Q560.0 1030.0 550.0 1030.0 L94.0 1030.0 Q84.0 1030.0 84.0 1020.0 L84.0 923.2 Q84.0 913.2 94.0 913.2 L134.2 913.2" fill="none" stroke="#D8232A" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g><title>3V3 joint screen to screen LED</title><path d="M686.0 302.0 L748.0 302.0" fill="none" stroke="#F28C00" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g><title>3V3 joint heat to heat sensor VCC</title><path d="M686.0 372.0 L748.0 372.0" fill="none" stroke="#F28C00" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g><title>booster VOUT− to GND joint in</title><path d="M748.0 570.0 L686.0 570.0" fill="none" stroke="#1D1E21" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g><title>GND joint screen to screen GND</title><path d="M686.0 640.0 L748.0 640.0" fill="none" stroke="#1D1E21" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g><title>GND joint heat to heat sensor GND</title><path d="M686.0 710.0 L748.0 710.0" fill="none" stroke="#1D1E21" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g><title>GND joint trigger to trigger button other wire</title><path d="M686.0 780.0 L748.0 780.0" fill="none" stroke="#1D1E21" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g><title>GND joint transistor to transistor E</title><path d="M686.0 850.0 L748.0 850.0" fill="none" stroke="#1D1E21" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g><title>GND joint divider to 100 kilohm B outer end</title><path d="M686.0 920.0 L748.0 920.0" fill="none" stroke="#1D1E21" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g><title>booster VOUT+ to 5 V joint in</title><path d="M748.0 1130.0 L686.0 1130.0" fill="none" stroke="#D8232A" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g><title>5 V joint screen to screen VCC</title><path d="M686.0 1200.0 L748.0 1200.0" fill="none" stroke="#D8232A" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g><title>5 V joint led to LED 1 +</title><path d="M686.0 1270.0 L748.0 1270.0" fill="none" stroke="#D8232A" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<circle cx="134.2" cy="343.2" r="5.0" fill="#F28C00" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="640.0" cy="302.0" r="5.0" fill="#F28C00" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="640.0" cy="913.2" r="5.0" fill="#1D1E21" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="434.2" cy="913.2" r="5.0" fill="#1D1E21" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="640.0" cy="1200.0" r="5.0" fill="#D8232A" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="134.2" cy="913.2" r="5.0" fill="#D8232A" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="686.0" cy="302.0" r="5.0" fill="#F28C00" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="748.0" cy="302.0" r="5.0" fill="#F28C00" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="686.0" cy="372.0" r="5.0" fill="#F28C00" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="748.0" cy="372.0" r="5.0" fill="#F28C00" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="748.0" cy="570.0" r="7.0" fill="#1D1E21" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="686.0" cy="570.0" r="7.0" fill="#1D1E21" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="686.0" cy="640.0" r="5.0" fill="#1D1E21" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="748.0" cy="640.0" r="5.0" fill="#1D1E21" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="686.0" cy="710.0" r="5.0" fill="#1D1E21" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="748.0" cy="710.0" r="5.0" fill="#1D1E21" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="686.0" cy="780.0" r="5.0" fill="#1D1E21" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="748.0" cy="780.0" r="5.0" fill="#1D1E21" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="686.0" cy="850.0" r="5.0" fill="#1D1E21" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="748.0" cy="850.0" r="5.0" fill="#1D1E21" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="686.0" cy="920.0" r="5.0" fill="#1D1E21" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="748.0" cy="920.0" r="5.0" fill="#1D1E21" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="748.0" cy="1130.0" r="7.0" fill="#D8232A" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="686.0" cy="1130.0" r="7.0" fill="#D8232A" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="686.0" cy="1200.0" r="5.0" fill="#D8232A" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="748.0" cy="1200.0" r="5.0" fill="#D8232A" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="686.0" cy="1270.0" r="5.0" fill="#D8232A" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="748.0" cy="1270.0" r="5.0" fill="#D8232A" stroke="#FFFFFF" stroke-width="2"/>
+<text x="284.2" y="717.4" font-size="26" font-weight="700" fill="#1B1D21" text-anchor="middle">ESP32-S3</text>
+<text x="149.2" y="352.7" font-size="26" font-weight="700" fill="#FFFFFF" text-anchor="start">3V3</text>
+<text x="149.2" y="382.7" font-size="26" fill="#9299A2" text-anchor="start">EN</text>
+<text x="149.2" y="412.7" font-size="26" fill="#9299A2" text-anchor="start">4</text>
+<text x="149.2" y="442.7" font-size="26" fill="#9299A2" text-anchor="start">5</text>
+<text x="149.2" y="472.7" font-size="26" fill="#9299A2" text-anchor="start">6</text>
+<text x="149.2" y="502.7" font-size="26" fill="#9299A2" text-anchor="start">7</text>
+<text x="149.2" y="532.7" font-size="26" fill="#9299A2" text-anchor="start">15</text>
+<text x="149.2" y="562.7" font-size="26" fill="#9299A2" text-anchor="start">16</text>
+<text x="149.2" y="592.7" font-size="26" fill="#9299A2" text-anchor="start">17</text>
+<text x="149.2" y="622.7" font-size="26" fill="#9299A2" text-anchor="start">18</text>
+<text x="149.2" y="652.7" font-size="26" fill="#9299A2" text-anchor="start">8</text>
+<text x="149.2" y="682.7" font-size="26" fill="#9299A2" text-anchor="start">3</text>
+<text x="149.2" y="712.7" font-size="26" fill="#9299A2" text-anchor="start">46</text>
+<text x="149.2" y="742.7" font-size="26" fill="#9299A2" text-anchor="start">9</text>
+<text x="149.2" y="772.7" font-size="26" fill="#9299A2" text-anchor="start">10</text>
+<text x="149.2" y="802.7" font-size="26" fill="#9299A2" text-anchor="start">11</text>
+<text x="149.2" y="832.7" font-size="26" fill="#9299A2" text-anchor="start">12</text>
+<text x="149.2" y="862.7" font-size="26" fill="#9299A2" text-anchor="start">13</text>
+<text x="149.2" y="892.7" font-size="26" fill="#9299A2" text-anchor="start">14</text>
+<text x="149.2" y="922.7" font-size="26" font-weight="700" fill="#FFFFFF" text-anchor="start">5V</text>
+<text x="419.2" y="352.7" font-size="26" fill="#9299A2" text-anchor="end">TX</text>
+<text x="419.2" y="382.7" font-size="26" fill="#9299A2" text-anchor="end">RX</text>
+<text x="419.2" y="412.7" font-size="26" fill="#9299A2" text-anchor="end">1</text>
+<text x="419.2" y="442.7" font-size="26" fill="#9299A2" text-anchor="end">2</text>
+<text x="419.2" y="472.7" font-size="26" fill="#9299A2" text-anchor="end">42</text>
+<text x="419.2" y="502.7" font-size="26" fill="#9299A2" text-anchor="end">41</text>
+<text x="419.2" y="532.7" font-size="26" fill="#9299A2" text-anchor="end">40</text>
+<text x="419.2" y="562.7" font-size="26" fill="#9299A2" text-anchor="end">39</text>
+<text x="419.2" y="592.7" font-size="26" fill="#9299A2" text-anchor="end">38</text>
+<text x="419.2" y="622.7" font-size="26" fill="#9299A2" text-anchor="end">37</text>
+<text x="419.2" y="652.7" font-size="26" fill="#9299A2" text-anchor="end">36</text>
+<text x="419.2" y="682.7" font-size="26" fill="#9299A2" text-anchor="end">35</text>
+<text x="419.2" y="712.7" font-size="26" fill="#9299A2" text-anchor="end">0</text>
+<text x="419.2" y="742.7" font-size="26" fill="#9299A2" text-anchor="end">45</text>
+<text x="419.2" y="772.7" font-size="26" fill="#9299A2" text-anchor="end">48</text>
+<text x="419.2" y="802.7" font-size="26" fill="#9299A2" text-anchor="end">47</text>
+<text x="419.2" y="832.7" font-size="26" fill="#9299A2" text-anchor="end">21</text>
+<text x="419.2" y="862.7" font-size="26" fill="#9299A2" text-anchor="end">20</text>
+<text x="419.2" y="892.7" font-size="26" fill="#9299A2" text-anchor="end">19</text>
+<text x="419.2" y="922.7" font-size="26" font-weight="700" fill="#FFFFFF" text-anchor="end">GND</text>
+<text x="284.0" y="992.0" font-size="28" font-weight="700" fill="#1B1D21" text-anchor="middle">Main board</text>
+<text x="663.0" y="347.0" font-size="28" font-weight="700" fill="#1B1D21" text-anchor="middle"></text>
+<text x="663.0" y="755.0" font-size="28" font-weight="700" fill="#FFFFFF" text-anchor="middle"></text>
+<text x="663.0" y="1210.0" font-size="28" font-weight="700" fill="#FFFFFF" text-anchor="middle"></text>
+<text x="640.0" y="244.0" font-size="28" font-weight="700" fill="#B35F00" text-anchor="start">3V3 joint: 3 wires</text>
+<text x="640.0" y="512.0" font-size="28" font-weight="700" fill="#1B1D21" text-anchor="start">GND joint: 7 wires</text>
+<text x="640.0" y="1072.0" font-size="28" font-weight="700" fill="#B8141B" text-anchor="start">5 V joint: 4 wires</text>
+<text x="836.0" y="311.5" font-size="26" font-weight="700" fill="#1B1D21" text-anchor="middle">Screen LED</text>
+<text x="868.5" y="381.5" font-size="26" font-weight="700" fill="#1B1D21" text-anchor="middle">Heat sensor VCC</text>
+<text x="860.0" y="579.5" font-size="26" font-weight="700" fill="#1B1D21" text-anchor="middle">Booster VOUT−</text>
+<text x="839.0" y="649.5" font-size="26" font-weight="700" fill="#1B1D21" text-anchor="middle">Screen GND</text>
+<text x="870.0" y="719.5" font-size="26" font-weight="700" fill="#1B1D21" text-anchor="middle">Heat sensor GND</text>
+<text x="853.0" y="789.5" font-size="26" font-weight="700" fill="#1B1D21" text-anchor="middle">Trigger button</text>
+<text x="839.0" y="859.5" font-size="26" font-weight="700" fill="#1B1D21" text-anchor="middle">Transistor E</text>
+<text x="889.0" y="929.5" font-size="26" font-weight="700" fill="#1B1D21" text-anchor="middle">Battery level, 100 kΩ</text>
+<text x="860.0" y="1139.5" font-size="26" font-weight="700" fill="#1B1D21" text-anchor="middle">Booster VOUT+</text>
+<text x="837.5" y="1209.5" font-size="26" font-weight="700" fill="#1B1D21" text-anchor="middle">Screen VCC</text>
+<text x="857.0" y="1279.5" font-size="26" font-weight="700" fill="#1B1D21" text-anchor="middle">LED 1, long leg</text>
+<text x="1200.0" y="226.0" font-size="30" font-weight="700" fill="#1B1D21" text-anchor="start">How to make a joint</text>
+<text x="1530.0" y="282.0" font-size="26" fill="#1B1D21" text-anchor="start">Heat-shrink over</text>
+<text x="1530.0" y="314.0" font-size="26" fill="#1B1D21" text-anchor="start">all wires. Bare</text>
+<text x="1530.0" y="346.0" font-size="26" fill="#1B1D21" text-anchor="start">the ends.</text>
+<text x="1530.0" y="479.0" font-size="26" fill="#1B1D21" text-anchor="start">Twist them.</text>
+<text x="1530.0" y="649.0" font-size="26" fill="#1B1D21" text-anchor="start">Solder them.</text>
+<text x="1530.0" y="802.0" font-size="26" fill="#1B1D21" text-anchor="start">Shrink it on. No</text>
+<text x="1530.0" y="834.0" font-size="26" fill="#1B1D21" text-anchor="start">bare metal left.</text>
+<circle cx="1166.0" cy="300.0" r="23.0" fill="#1B1D21" stroke="none" stroke-width="0"/>
+<text x="1166.0" y="310.0" font-size="28" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<circle cx="1166.0" cy="470.0" r="23.0" fill="#1B1D21" stroke="none" stroke-width="0"/>
+<text x="1166.0" y="480.0" font-size="28" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<circle cx="1166.0" cy="640.0" r="23.0" fill="#1B1D21" stroke="none" stroke-width="0"/>
+<text x="1166.0" y="650.0" font-size="28" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<circle cx="1166.0" cy="810.0" r="23.0" fill="#1B1D21" stroke="none" stroke-width="0"/>
+<text x="1166.0" y="820.0" font-size="28" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="1164.0" y="946.9" font-size="26" font-weight="700" fill="#B8141B" text-anchor="start">Label each joint at once</text>
+<text x="1164.0" y="981.9" font-size="26" fill="#1B1D21" text-anchor="start">5 V, 3V3 and GND look alike. A plus</text>
+<text x="1164.0" y="1016.9" font-size="26" fill="#1B1D21" text-anchor="start">joint on a GND pin is a short circuit.</text>
+<text x="1142.0" y="1097.0" font-size="28" font-weight="700" fill="#1B1D21" text-anchor="start">Ends made from jumper wires</text>
+<text x="1340.0" y="1154.0" font-size="26" fill="#1B1D21" text-anchor="start">socket: goes onto a pin</text>
+<text x="1340.0" y="1210.0" font-size="26" fill="#1B1D21" text-anchor="start">pin: goes into a socket</text>
+</g>
+</svg>

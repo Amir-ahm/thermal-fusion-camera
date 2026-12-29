@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1175" width="1800" height="1175" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" role="img" aria-label="5 Heat sensor">
+<title>5 Heat sensor</title>
+<defs><clipPath id="c1"><path d="M60.0 236.4 L77.2 227.4 L94.4 236.4 L111.6 227.4 L128.8 236.4 L146.0 227.4 L163.2 236.4 L180.4 227.4 L197.6 236.4 L214.8 227.4 L232.0 236.4 L249.2 227.4 L266.4 236.4 L283.6 227.4 L300.8 236.4 L318.0 227.4 L335.2 236.4 L352.4 227.4 L369.6 236.4 L386.8 227.4 L404.0 236.4 L421.2 227.4 L438.4 236.4 L455.6 227.4 L472.8 236.4 L490.0 227.4 L507.2 236.4 L524.4 227.4 L541.6 236.4 L541.6 552.8 L60.0 552.8 Z"/></clipPath></defs>
+<rect width="1800" height="1175" fill="#F4F6F8"/>
+<text x="50.0" y="66.0" font-size="42" font-weight="700" fill="#1B1D21" text-anchor="start">5 Heat sensor</text>
+<text x="50.0" y="108.0" font-size="28" fill="#59616B" text-anchor="start">The cable that comes with the sensor plugs into its white socket. Its four free ends go here:</text>
+<g transform="translate(0 -40)">
+<path d="M60.0 236.4 L77.2 227.4 L94.4 236.4 L111.6 227.4 L128.8 236.4 L146.0 227.4 L163.2 236.4 L180.4 227.4 L197.6 236.4 L214.8 227.4 L232.0 236.4 L249.2 227.4 L266.4 236.4 L283.6 227.4 L300.8 236.4 L318.0 227.4 L335.2 236.4 L352.4 227.4 L369.6 236.4 L386.8 227.4 L404.0 236.4 L421.2 227.4 L438.4 236.4 L455.6 227.4 L472.8 236.4 L490.0 227.4 L507.2 236.4 L524.4 227.4 L541.6 236.4 L541.6 552.8 L60.0 552.8 Z" fill="#24272C" stroke="#0F1113" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g clip-path="url(#c1)">
+<rect x="155.8" y="-330.7" width="290.0" height="298.0" rx="4" fill="#C6CACF" stroke="#8B9198" stroke-width="2"/>
+<rect x="164.9" y="-32.7" width="6.0" height="22.5" rx="0" fill="#D9B45A" stroke="none" stroke-width="0"/>
+<rect x="189.0" y="-32.7" width="6.0" height="22.5" rx="0" fill="#D9B45A" stroke="none" stroke-width="0"/>
+<rect x="213.2" y="-32.7" width="6.0" height="22.5" rx="0" fill="#D9B45A" stroke="none" stroke-width="0"/>
+<rect x="237.4" y="-32.7" width="6.0" height="22.5" rx="0" fill="#D9B45A" stroke="none" stroke-width="0"/>
+<rect x="261.5" y="-32.7" width="6.0" height="22.5" rx="0" fill="#D9B45A" stroke="none" stroke-width="0"/>
+<rect x="285.7" y="-32.7" width="6.0" height="22.5" rx="0" fill="#D9B45A" stroke="none" stroke-width="0"/>
+<rect x="309.9" y="-32.7" width="6.0" height="22.5" rx="0" fill="#D9B45A" stroke="none" stroke-width="0"/>
+<rect x="334.0" y="-32.7" width="6.0" height="22.5" rx="0" fill="#D9B45A" stroke="none" stroke-width="0"/>
+<rect x="358.2" y="-32.7" width="6.0" height="22.5" rx="0" fill="#D9B45A" stroke="none" stroke-width="0"/>
+<rect x="382.4" y="-32.7" width="6.0" height="22.5" rx="0" fill="#D9B45A" stroke="none" stroke-width="0"/>
+<rect x="406.5" y="-32.7" width="6.0" height="22.5" rx="0" fill="#D9B45A" stroke="none" stroke-width="0"/>
+<rect x="430.7" y="-32.7" width="6.0" height="22.5" rx="0" fill="#D9B45A" stroke="none" stroke-width="0"/>
+<rect x="153.5" y="100.7" width="294.5" height="76.2" rx="3" fill="#ECEAE2" stroke="#A7A59B" stroke-width="2"/>
+<rect x="169.7" y="176.9" width="3.0" height="15.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="181.0" y="176.9" width="3.0" height="15.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="192.2" y="176.9" width="3.0" height="15.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="203.5" y="176.9" width="3.0" height="15.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="214.8" y="176.9" width="3.0" height="15.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="226.0" y="176.9" width="3.0" height="15.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="237.3" y="176.9" width="3.0" height="15.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="248.6" y="176.9" width="3.0" height="15.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="259.9" y="176.9" width="3.0" height="15.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="271.1" y="176.9" width="3.0" height="15.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="282.4" y="176.9" width="3.0" height="15.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="293.7" y="176.9" width="3.0" height="15.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="304.9" y="176.9" width="3.0" height="15.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="316.2" y="176.9" width="3.0" height="15.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="327.5" y="176.9" width="3.0" height="15.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="338.7" y="176.9" width="3.0" height="15.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="350.0" y="176.9" width="3.0" height="15.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="361.3" y="176.9" width="3.0" height="15.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="372.5" y="176.9" width="3.0" height="15.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="383.8" y="176.9" width="3.0" height="15.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="395.1" y="176.9" width="3.0" height="15.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="406.3" y="176.9" width="3.0" height="15.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="417.6" y="176.9" width="3.0" height="15.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="428.9" y="176.9" width="3.0" height="15.6" rx="0" fill="#C9CDD2" stroke="none" stroke-width="0"/>
+<rect x="157.5" y="69.5" width="286.5" height="39.8" rx="3" fill="#3A3E44" stroke="#15171A" stroke-width="2"/>
+<rect x="137.8" y="287.8" width="52.0" height="62.4" rx="3" fill="#BFC4C9" stroke="#7E858C" stroke-width="1.5"/>
+<circle cx="163.8" cy="318.9" r="17.3" fill="#2B2E33" stroke="none" stroke-width="0"/>
+<rect x="411.8" y="287.8" width="52.0" height="62.4" rx="3" fill="#BFC4C9" stroke="#7E858C" stroke-width="1.5"/>
+<circle cx="437.8" cy="318.9" r="17.3" fill="#2B2E33" stroke="none" stroke-width="0"/>
+<rect x="232.4" y="305.1" width="19.1" height="29.4" rx="0" fill="#E4E1D2" stroke="#9A978A" stroke-width="1"/>
+<rect x="261.8" y="305.1" width="19.1" height="29.4" rx="0" fill="#E4E1D2" stroke="#9A978A" stroke-width="1"/>
+<rect x="291.3" y="305.1" width="19.1" height="29.4" rx="0" fill="#E4E1D2" stroke="#9A978A" stroke-width="1"/>
+<rect x="320.7" y="305.1" width="19.1" height="29.4" rx="0" fill="#E4E1D2" stroke="#9A978A" stroke-width="1"/>
+<rect x="350.2" y="305.1" width="19.1" height="29.4" rx="0" fill="#FFFFFF" stroke="#9A978A" stroke-width="1"/>
+</g>
+<rect x="139.8" y="416.0" width="141.0" height="155.9" rx="6" fill="#AEB4BB" stroke="#5E656D" stroke-width="2"/>
+<rect x="159.5" y="537.2" width="101.5" height="22.5" rx="5" fill="#3A3E44" stroke="none" stroke-width="0"/>
+<rect x="290.8" y="416.0" width="141.0" height="155.9" rx="6" fill="#AEB4BB" stroke="#5E656D" stroke-width="2"/>
+<rect x="310.5" y="537.2" width="101.5" height="22.5" rx="5" fill="#3A3E44" stroke="none" stroke-width="0"/>
+<circle cx="80.8" cy="269.4" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="80.8" cy="313.4" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="80.8" cy="357.4" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="80.8" cy="401.4" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="80.8" cy="445.4" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="80.8" cy="489.4" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="80.8" cy="533.4" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="520.8" cy="269.4" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="520.8" cy="313.4" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="520.8" cy="357.4" r="9.0" fill="#E3B84B" stroke="#0F1113" stroke-width="2"/>
+<circle cx="520.8" cy="401.4" r="9.0" fill="#E3B84B" stroke="#0F1113" stroke-width="2"/>
+<circle cx="520.8" cy="445.4" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="520.8" cy="489.4" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<circle cx="520.8" cy="533.4" r="9.0" fill="#8D7B4A" stroke="#0F1113" stroke-width="2"/>
+<rect x="1190.0" y="250.0" width="527.3" height="477.0" rx="5" fill="#24272C" stroke="#0F1113" stroke-width="2"/>
+<circle cx="1656.4" cy="313.6" r="38.4" fill="#E8D9A8" stroke="#0F1113" stroke-width="1.5"/>
+<circle cx="1656.4" cy="313.6" r="26.5" fill="#F4F6F8" stroke="none" stroke-width="0"/>
+<circle cx="1656.4" cy="663.4" r="38.4" fill="#E8D9A8" stroke="#0F1113" stroke-width="1.5"/>
+<circle cx="1656.4" cy="663.4" r="26.5" fill="#F4F6F8" stroke="none" stroke-width="0"/>
+<circle cx="1571.6" cy="493.8" r="129.9" fill="none" stroke="#E9EBED" stroke-width="2.5"/>
+<circle cx="1571.6" cy="493.8" r="121.9" fill="#121416" stroke="#000" stroke-width="1.5"/>
+<circle cx="1571.6" cy="493.8" r="95.4" fill="#2B3036" stroke="#000" stroke-width="1.5"/>
+<circle cx="1571.6" cy="493.8" r="63.6" fill="#15181B" stroke="#000" stroke-width="1.5"/>
+<circle cx="1571.6" cy="493.8" r="39.8" fill="#6E7884" stroke="#000" stroke-width="1.5"/>
+<rect x="1168.8" y="371.9" width="132.5" height="259.7" rx="4" fill="#F1EEE2" stroke="#A7A59B" stroke-width="2"/>
+<rect x="1168.8" y="393.1" width="90.1" height="217.3" rx="3" fill="#DAD6C6" stroke="#A7A59B" stroke-width="1.5"/>
+<rect x="1301.3" y="414.3" width="26.5" height="15.9" rx="0" fill="#D5D9DD" stroke="none" stroke-width="0"/>
+<circle cx="1221.8" cy="422.2" r="7.0" fill="#E3B84B" stroke="#5C4708" stroke-width="1.5"/>
+<rect x="1301.3" y="467.3" width="26.5" height="15.9" rx="0" fill="#D5D9DD" stroke="none" stroke-width="0"/>
+<circle cx="1221.8" cy="475.2" r="7.0" fill="#E3B84B" stroke="#5C4708" stroke-width="1.5"/>
+<rect x="1301.3" y="520.3" width="26.5" height="15.9" rx="0" fill="#D5D9DD" stroke="none" stroke-width="0"/>
+<circle cx="1221.8" cy="528.2" r="7.0" fill="#E3B84B" stroke="#5C4708" stroke-width="1.5"/>
+<rect x="1301.3" y="573.3" width="26.5" height="15.9" rx="0" fill="#D5D9DD" stroke="none" stroke-width="0"/>
+<circle cx="1221.8" cy="581.2" r="7.0" fill="#E3B84B" stroke="#5C4708" stroke-width="1.5"/>
+<rect x="348.0" y="687.0" width="152.0" height="46.0" rx="23" fill="#FFFFFF" stroke="#1D1E21" stroke-width="4"/>
+<rect x="361.0" y="767.0" width="139.0" height="46.0" rx="23" fill="#FFFFFF" stroke="#F28C00" stroke-width="4"/>
+<rect x="60.0" y="880.0" width="1000.0" height="131.0" rx="10" fill="#FDECEC" stroke="#B8141B" stroke-width="3"/>
+<g><title>main board 47 to heat sensor SCL</title><path d="M520.8 357.4 L870.0 357.4 Q880.0 357.4 880.0 367.4 L880.0 465.2 Q880.0 475.2 890.0 475.2 L1221.8 475.2" fill="none" stroke="#1C9447" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g><title>main board 21 to heat sensor SDA</title><path d="M520.8 401.4 L770.0 401.4 Q780.0 401.4 780.0 411.4 L780.0 412.2 Q780.0 422.2 790.0 422.2 L867.0 422.2 A13.0 13.0 0 0 1 880.0 409.2 A13.0 13.0 0 0 1 893.0 422.2 L1221.8 422.2" fill="none" stroke="#5F6873" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/><path d="M520.8 401.4 L770.0 401.4 Q780.0 401.4 780.0 411.4 L780.0 412.2 Q780.0 422.2 790.0 422.2 L867.0 422.2 A13.0 13.0 0 0 1 880.0 409.2 A13.0 13.0 0 0 1 893.0 422.2 L1221.8 422.2" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g><title>GND joint heat to heat sensor GND</title><path d="M500.0 710.0 L860.0 710.0 Q870.0 710.0 870.0 700.0 L870.0 538.2 Q870.0 528.2 880.0 528.2 L1221.8 528.2" fill="none" stroke="#1D1E21" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g><title>3V3 joint heat to heat sensor VCC</title><path d="M500.0 790.0 L930.0 790.0 Q940.0 790.0 940.0 780.0 L940.0 591.2 Q940.0 581.2 950.0 581.2 L1221.8 581.2" fill="none" stroke="#F28C00" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<path d="M867.0 422.2 A13.0 13.0 0 0 1 880.0 409.2 A13.0 13.0 0 0 1 893.0 422.2" fill="none" stroke="#F4F6F8" stroke-width="17"/>
+<path d="M867.0 422.2 A13.0 13.0 0 0 1 880.0 409.2 A13.0 13.0 0 0 1 893.0 422.2" fill="none" stroke="#5F6873" stroke-width="11" stroke-linecap="round"/>
+<path d="M867.0 422.2 A13.0 13.0 0 0 1 880.0 409.2 A13.0 13.0 0 0 1 893.0 422.2" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+<circle cx="520.8" cy="357.4" r="5.0" fill="#1C9447" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="1221.8" cy="475.2" r="5.0" fill="#1C9447" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="520.8" cy="401.4" r="5.0" fill="#FFFFFF" stroke="#5F6873" stroke-width="2"/>
+<circle cx="1221.8" cy="422.2" r="5.0" fill="#FFFFFF" stroke="#5F6873" stroke-width="2"/>
+<circle cx="500.0" cy="710.0" r="5.0" fill="#1D1E21" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="1221.8" cy="528.2" r="5.0" fill="#1D1E21" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="500.0" cy="790.0" r="5.0" fill="#F28C00" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="1221.8" cy="581.2" r="5.0" fill="#F28C00" stroke="#FFFFFF" stroke-width="2"/>
+<text x="95.8" y="278.9" font-size="30" fill="#9299A2" text-anchor="start">9</text>
+<text x="95.8" y="322.9" font-size="30" fill="#9299A2" text-anchor="start">10</text>
+<text x="95.8" y="366.9" font-size="30" fill="#9299A2" text-anchor="start">11</text>
+<text x="95.8" y="410.9" font-size="30" fill="#9299A2" text-anchor="start">12</text>
+<text x="95.8" y="454.9" font-size="30" fill="#9299A2" text-anchor="start">13</text>
+<text x="95.8" y="498.9" font-size="30" fill="#9299A2" text-anchor="start">14</text>
+<text x="95.8" y="542.9" font-size="30" fill="#9299A2" text-anchor="start">5V</text>
+<text x="505.8" y="278.9" font-size="30" fill="#9299A2" text-anchor="end">45</text>
+<text x="505.8" y="322.9" font-size="30" fill="#9299A2" text-anchor="end">48</text>
+<text x="505.8" y="366.9" font-size="30" font-weight="700" fill="#FFFFFF" text-anchor="end">47</text>
+<text x="505.8" y="410.9" font-size="30" font-weight="700" fill="#FFFFFF" text-anchor="end">21</text>
+<text x="505.8" y="454.9" font-size="30" fill="#9299A2" text-anchor="end">20</text>
+<text x="505.8" y="498.9" font-size="30" fill="#9299A2" text-anchor="end">19</text>
+<text x="505.8" y="542.9" font-size="30" fill="#9299A2" text-anchor="end">GND</text>
+<text x="60.0" y="212.0" font-size="28" font-weight="700" fill="#1B1D21" text-anchor="start">Main board, USB end</text>
+<text x="1333.1" y="431.8" font-size="34" font-weight="700" fill="#FFFFFF" text-anchor="start">SDA</text>
+<text x="1333.1" y="484.8" font-size="34" font-weight="700" fill="#FFFFFF" text-anchor="start">SCL</text>
+<text x="1333.1" y="537.8" font-size="34" font-weight="700" fill="#FFFFFF" text-anchor="start">GND</text>
+<text x="1333.1" y="590.8" font-size="34" font-weight="700" fill="#FFFFFF" text-anchor="start">VCC</text>
+<text x="1216.5" y="718.0" font-size="26" font-weight="700" fill="#E9EBED" text-anchor="start">MLX9064X</text>
+<text x="1190.0" y="212.0" font-size="28" font-weight="700" fill="#1B1D21" text-anchor="start">Heat sensor MLX90640</text>
+<text x="424.0" y="719.5" font-size="26" font-weight="700" fill="#1B1D21" text-anchor="middle">GND joint</text>
+<text x="430.5" y="799.5" font-size="26" font-weight="700" fill="#1B1D21" text-anchor="middle">3V3 joint</text>
+<text x="975.0" y="410.2" font-size="26" fill="#1B1D21" text-anchor="start">white wire</text>
+<text x="975.0" y="463.2" font-size="26" fill="#1B1D21" text-anchor="start">green wire</text>
+<text x="975.0" y="516.2" font-size="26" fill="#1B1D21" text-anchor="start">black wire</text>
+<text x="975.0" y="569.2" font-size="26" fill="#1B1D21" text-anchor="start">red wire, 3.3 V</text>
+<text x="82.0" y="916.9" font-size="26" font-weight="700" fill="#B8141B" text-anchor="start">3V3 only, never 5 V</text>
+<text x="82.0" y="951.9" font-size="26" fill="#1B1D21" text-anchor="start">The red wire of the sensor&#x27;s cable goes to the 3V3 joint. On 5 V its</text>
+<text x="82.0" y="986.9" font-size="26" fill="#1B1D21" text-anchor="start">data wires would put 5 V on pins 21 and 47: too much for the main board.</text>
+<text x="1100.0" y="900.0" font-size="26" font-weight="700" fill="#1B1D21" text-anchor="start">The names are printed on the sensor</text>
+<text x="1100.0" y="936.0" font-size="26" fill="#1B1D21" text-anchor="start">in a small box beside the white socket.</text>
+<text x="1100.0" y="972.0" font-size="26" fill="#1B1D21" text-anchor="start">The wire colours are those of our cable:</text>
+<text x="1100.0" y="1008.0" font-size="26" fill="#1B1D21" text-anchor="start">if yours differ, go by the names.</text>
+<text x="60.0" y="1080.0" font-size="28" font-weight="700" fill="#1B1D21" text-anchor="start">Before you go on</text>
+<text x="60.0" y="1120.0" font-size="26" fill="#1B1D21" text-anchor="start">The start screen says “Thermal OK” and your hand shows up warm. “Thermal NOT FOUND”: SDA and SCL are swapped or a plug is</text>
+<text x="60.0" y="1156.0" font-size="26" fill="#1B1D21" text-anchor="start">loose. Swapping these two breaks nothing.</text>
+</g>
+</svg>
