@@ -4,9 +4,9 @@ A handheld camera that sees heat and sees in the dark, in one picture. You can b
 
 ![The camera from the front, from behind and from the side](docs/images/camera.jpg)
 
-[![The film: what is inside the camera and what it shows](docs/images/intro.webp)](docs/intro.mp4?raw=true)
+[![The film: what is inside the camera and what it shows](docs/images/intro.webp)](https://cdn.jsdelivr.net/gh/Amir-ahm/thermal-fusion-camera@main/docs/intro.mp4)
 
-*The film, 70 seconds, without sound. [Download it with sound](docs/intro.mp4?raw=true) (5 MB).*
+*The film, 70 seconds. [Play it with sound](https://cdn.jsdelivr.net/gh/Amir-ahm/thermal-fusion-camera@main/docs/intro.mp4).*
 
 ## Four modes
 
